@@ -33,6 +33,10 @@ RewriteRule ^thermoformeuse-full-automatique/?$ /thermoformeuse-full-automatique
 RewriteRule ^operculeuses/?$ /operculeuse-automatique.html [R=301,L]
 RewriteRule ^process-ligne-de-production/?$ /index.html#ligne [R=301,L,NE]
 
+# ancien site archivé : aucun accès depuis internet
+RewriteRule "^(website|site)[ _-]?old(/|$)" - [F,L,NC]
+RewriteRule "^old[ _-]?(website|site)(/|$)" - [F,L,NC]
+
 # WordPress n'existe plus ici : adresses supprimées
 RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/|$) - [G,L]
 RewriteRule ^(wp-[a-z-]+|xmlrpc)\.php$ - [G,L]

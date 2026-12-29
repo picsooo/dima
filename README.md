@@ -9,5 +9,5 @@
 3. `cd source && python3 build.py && npm install && node pack.js`, puis push.
 
 ## Secrets GitHub (Settings, Secrets and variables, Actions)
-`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`, `FTP_DIR` (`public_html/`, ou `./` si le compte FTP ouvre directement dans public_html).
-Sans ces secrets, rien n'est envoyé. Si WordPress est encore dans le dossier, l'envoi est refusé.
+`FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`. `FTP_DIR` est facultatif : sans lui, le site va dans `public_html/` s'il existe, sinon dans le dossier du compte FTP.
+Si WordPress est encore dans le dossier, l'envoi est refusé.

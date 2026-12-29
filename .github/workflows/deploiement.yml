@@ -18,26 +18,26 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      FTP_HOST: ${{ secrets.FTP_HOST }}
-      FTP_USER: ${{ secrets.FTP_USER }}
-      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
-      FTP_DIR: ${{ secrets.FTP_DIR }}
+      FTP_HOST: ${{ secrets.FTP_HOST || secrets.FTP_SERVER }}
+      FTP_USER: ${{ secrets.FTP_USER || secrets.FTP_USERNAME }}
+      FTP_PASSWORD: ${{ secrets.FTP_PASSWORD || secrets.FTP_PASS }}
+      FTP_DIR: ${{ secrets.FTP_DIR || secrets.FTP_SERVER_DIR || secrets.FTP_REMOTE_DIR }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Vérifier les secrets
-        id: v
         run: |
-          if [ -z "$FTP_HOST" ] || [ -z "$FTP_USER" ] || [ -z "$FTP_PASSWORD" ] || [ -z "$FTP_DIR" ]; then
-            echo "::notice::Secrets FTP absents : rien n'a été mis en ligne. À ajouter : FTP_HOST, FTP_USER, FTP_PASSWORD, FTP_DIR"
-            echo "pret=non" >> "$GITHUB_OUTPUT"
-          else
-            case "$FTP_DIR" in */) ;; *) echo "::error::FTP_DIR doit finir par / (exemple : public_html/)"; exit 1;; esac
-            echo "pret=oui" >> "$GITHUB_OUTPUT"
+          manque=""
+          [ -z "$FTP_HOST" ] && manque="$manque FTP_HOST"
+          [ -z "$FTP_USER" ] && manque="$manque FTP_USER"
+          [ -z "$FTP_PASSWORD" ] && manque="$manque FTP_PASSWORD"
+          if [ -n "$manque" ]; then
+            echo "::error::Secrets absents :$manque. Rien n'a été mis en ligne."
+            exit 1
           fi
 
       - name: Vérifier que l'ancien WordPress a été déplacé
-        if: steps.v.outputs.pret == 'oui'
+        id: d
         run: |
           python3 - <<'PY'
           import ftplib, os, sys
@@ -48,24 +48,27 @@ jobs:
           f = FTPS(timeout=60)
           # hébergement mutualisé : le certificat porte souvent le nom du serveur
           f.connect(os.environ["FTP_HOST"], 21); f.login(os.environ["FTP_USER"], os.environ["FTP_PASSWORD"]); f.prot_p()
-          d = os.environ["FTP_DIR"]
+          noms = lambda: {x.rsplit("/", 1)[-1] for x in f.nlst()}
+          # sans FTP_DIR : public_html s'il existe, sinon le dossier d'arrivée du compte FTP
+          d = os.environ["FTP_DIR"].strip() or ("public_html/" if "public_html" in noms() else "./")
+          if not d.endswith("/"): d += "/"
           if d not in ("./", "/"): f.cwd(d.rstrip("/"))
-          n = {x.rsplit("/", 1)[-1] for x in f.nlst()}
+          n = noms()
           f.quit()
-          wp = sorted(n & {"wp-config.php", "wp-admin", "wp-content", "wp-includes", "wp-login.php"})
+          wp = sorted(n & {"wp-config.php", "wp-admin", "wp-content", "wp-includes", "wp-login.php", "index.php"})
           if wp:
               print("::error::WordPress est encore dans le dossier du site (" + ", ".join(wp) + "). Le déplacer d'abord hors de public_html.")
               sys.exit(1)
-          print("Dossier prêt.")
+          print("Dossier prêt :", d, "| déjà présent :", ", ".join(sorted(n - {".", ".."})[:40]))
+          open(os.environ["GITHUB_OUTPUT"], "a").write("dossier=" + d + "\n")
           PY
 
       - name: Envoyer les fichiers modifiés
-        if: steps.v.outputs.pret == 'oui'
         uses: SamKirkland/FTP-Deploy-Action@a51268f67f6605236975928ae28b0f7e9971d50a # v4.3.6
         with:
-          server: ${{ secrets.FTP_HOST }}
-          username: ${{ secrets.FTP_USER }}
-          password: ${{ secrets.FTP_PASSWORD }}
+          server: ${{ env.FTP_HOST }}
+          username: ${{ env.FTP_USER }}
+          password: ${{ env.FTP_PASSWORD }}
           protocol: ftps
           local-dir: ./public/
-          server-dir: ${{ secrets.FTP_DIR }}
+          server-dir: ${{ steps.d.outputs.dossier }}
