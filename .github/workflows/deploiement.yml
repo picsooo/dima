@@ -40,14 +40,30 @@ jobs:
         id: d
         run: |
           python3 - <<'PY'
-          import ftplib, os, sys
+          import ftplib, os, re, socket, sys
+          brut = os.environ["FTP_HOST"]
+          hote = re.sub(r"^[a-z]+://", "", brut.strip(), flags=re.I).split("/")[0].split("@")[-1].split(":")[0].strip()
+          def existe(h):
+              try: socket.getaddrinfo(h, 21); return True
+              except OSError: return False
+          if not existe(hote):
+              forme = [m for t, m in ((brut != brut.strip(), "espace ou retour à la ligne"), ("://" in brut, "commence par ftp://"), ("@" in brut, "contient un @ : c'est peut-être l'identifiant"), (" " in hote, "contient un espace"), ("." not in hote, "ne contient aucun point")) if t]
+              print("::error::Le serveur indiqué dans FTP_HOST est introuvable." + (" Remarque : " + ", ".join(forme) + "." if forme else ""))
+              for h in ("ftp.dimamachinery.com", "dimamachinery.com"):
+                  print("::notice::" + h.replace(".", " . ") + (" existe" if existe(h) else " n'existe pas"))
+              sys.exit(1)
           class FTPS(ftplib.FTP_TLS):  # certains serveurs exigent la même session TLS pour les données
               def ntransfercmd(self, cmd, rest=None):
                   c, t = ftplib.FTP.ntransfercmd(self, cmd, rest)
                   return self.context.wrap_socket(c, server_hostname=self.host, session=self.sock.session), t
           f = FTPS(timeout=60)
           # hébergement mutualisé : le certificat porte souvent le nom du serveur
-          f.connect(os.environ["FTP_HOST"], 21); f.login(os.environ["FTP_USER"], os.environ["FTP_PASSWORD"]); f.prot_p()
+          try:
+              f.connect(hote, 21); f.login(os.environ["FTP_USER"].strip(), os.environ["FTP_PASSWORD"]); f.prot_p()
+          except ftplib.error_perm as e:
+              print("::error::Connexion refusée par le serveur : identifiant ou mot de passe FTP incorrect (" + str(e)[:3] + ")."); sys.exit(1)
+          except OSError as e:
+              print("::error::Le serveur existe mais ne répond pas en FTP sécurisé sur le port 21 (" + type(e).__name__ + ")."); sys.exit(1)
           noms = lambda: {x.rsplit("/", 1)[-1] for x in f.nlst()}
           # sans FTP_DIR : public_html s'il existe, sinon le dossier d'arrivée du compte FTP
           d = os.environ["FTP_DIR"].strip() or ("public_html/" if "public_html" in noms() else "./")
@@ -60,13 +76,13 @@ jobs:
               print("::error::WordPress est encore dans le dossier du site (" + ", ".join(wp) + "). Le déplacer d'abord hors de public_html.")
               sys.exit(1)
           print("Dossier prêt :", d, "| déjà présent :", ", ".join(sorted(n - {".", ".."})[:40]))
-          open(os.environ["GITHUB_OUTPUT"], "a").write("dossier=" + d + "\n")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("dossier=" + d + "\nhote=" + hote + "\n")
           PY
 
       - name: Envoyer les fichiers modifiés
         uses: SamKirkland/FTP-Deploy-Action@a51268f67f6605236975928ae28b0f7e9971d50a # v4.3.6
         with:
-          server: ${{ env.FTP_HOST }}
+          server: ${{ steps.d.outputs.hote }}
           username: ${{ env.FTP_USER }}
           password: ${{ env.FTP_PASSWORD }}
           protocol: ftps
