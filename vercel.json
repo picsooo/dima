@@ -1,0 +1,237 @@
+{
+ "outputDirectory": "public",
+ "framework": null,
+ "buildCommand": "",
+ "installCommand": "",
+ "redirects": [
+  {
+   "source": "/v6/m-qz-mini.html",
+   "destination": "/thermoformeuse-qz-1000-mini.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-qz-midi.html",
+   "destination": "/thermoformeuse-qz-1000-midi.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-qz-maxi.html",
+   "destination": "/thermoformeuse-sous-vide-et-injection-gaz.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-qt.html",
+   "destination": "/thermoformeuse-full-automatique-qt.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-ffs.html",
+   "destination": "/machine-de-formage-remplissage-scellage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-mono-dose.html",
+   "destination": "/thermoformeuse-automatique-mono-dose.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-qp.html",
+   "destination": "/operculeuse-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-rotative.html",
+   "destination": "/conditionneuse-automatique-rotative.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-lineaire.html",
+   "destination": "/remplisseuse-scelleuse-lineaire.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-coupe-film.html",
+   "destination": "/machine-de-coupage-et-scellage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-vide-gaz.html",
+   "destination": "/machine-speciale-sur-mesure.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-stick.html",
+   "destination": "/conditionneuse-en-sticks.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-monobloc.html",
+   "destination": "/monobloc-full-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-bouchonneuse.html",
+   "destination": "/remplisseuse-lineaire-rincage-et-bouchage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-boucheuse.html",
+   "destination": "/boucheuse-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-etiqueteuse.html",
+   "destination": "/etiqueteuse-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-doypack.html",
+   "destination": "/conditionneuse-doypack.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-stockage.html",
+   "destination": "/tank-de-stockage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-separateur.html",
+   "destination": "/separateur-et-clarificateur.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-pasteurisateur.html",
+   "destination": "/unite-de-pasteurisation.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-cuve-past.html",
+   "destination": "/cuve-de-pasteurisation.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-homogeneisateur.html",
+   "destination": "/homogeneisateur.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-refroidissement.html",
+   "destination": "/tank-de-refroidissement.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-tube.html",
+   "destination": "/tube-de-dosage-des-ferments.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-fromagere.html",
+   "destination": "/cuve-fromagere.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-tambour.html",
+   "destination": "/tambour-d-egouttage-perfore.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-repartiteur.html",
+   "destination": "/repartiteur-de-caille.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-caillage.html",
+   "destination": "/bac-de-caillage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-vis.html",
+   "destination": "/cuiseur-a-vapeur-a-vis.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-filatrice.html",
+   "destination": "/filatrice-mozzarella.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-cuiseur.html",
+   "destination": "/cuiseur-semi-automatique-200-kg.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-fondu-ligne.html",
+   "destination": "/cuiseur-fromage-fondu.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-mozza.html",
+   "destination": "/formatrice-de-mozzarella.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-saumure.html",
+   "destination": "/bac-de-saumurage.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-sauces.html",
+   "destination": "/process-full-automatique-pour-sauces.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/m-compresseur.html",
+   "destination": "/compresseur-a-vis-vvk-20-d-plus-t.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/produit-1.html",
+   "destination": "/monobloc-full-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/produit-2.html",
+   "destination": "/monobloc-full-automatique.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/machines.html",
+   "destination": "/machines.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/contact.html",
+   "destination": "/contact.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/entreprise.html",
+   "destination": "/entreprise.html",
+   "permanent": false
+  },
+  {
+   "source": "/v6/:p*",
+   "destination": "/",
+   "permanent": false
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "SAMEORIGIN"
+    },
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    }
+   ]
+  }
+ ]
+}

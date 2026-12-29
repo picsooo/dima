@@ -1,0 +1,38 @@
+{
+ "cuiseur": {
+  "Capacité": "200 kg",
+  "Chauffe": "Vapeur directe et indirecte",
+  "Vide": "Pompe à vide intégrée",
+  "Puissance": "Moteur 20 ch",
+  "Équipement": "Racleur"
+ },
+ "refroidissement": {
+  "Capacité": "250 à 6 000 litres",
+  "Température de travail": "De 35 °C à 4 °C en moins de 3 h, par 32 °C ambiants"
+ },
+ "qp": {
+  "Matériau": "Pièces inox démontables",
+  "Commande": "Écran tactile"
+ },
+ "caillage": {
+  "Matériau": "Inox"
+ },
+ "filatrice": {
+  "Matériau": "Inox"
+ },
+ "etiqueteuse": {
+  "Commande": "Écran"
+ },
+ "fondu-ligne": {
+  "Commande": "Écran"
+ },
+ "sauces": {
+  "Commande": "Écran"
+ },
+ "monobloc": {
+  "Commande": "Écran"
+ },
+ "compresseur": {
+  "Commande": "Écran de contrôle"
+ }
+}

@@ -1,0 +1,859 @@
+{
+ "m": [
+  {
+   "i": "qz-mini",
+   "n": "Thermoformeuse QZ 1000 Mini",
+   "c": "cond",
+   "b": "Opack",
+   "t": "La plus compacte de la famille Opack : le thermoformage complet dans un encombrement réduit.",
+   "p": [
+    "SkinPack",
+    "Atmosphère modifiée (MAP)",
+    "Sous vide",
+    "Scellage simple"
+   ],
+   "k": "Types d'emballage",
+   "u": [
+    "Fromage",
+    "Charcuterie",
+    "Plats préparés"
+   ]
+  },
+  {
+   "i": "qz-midi",
+   "n": "Thermoformeuse QZ 1000 Midi",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Pour les volumes intermédiaires. Peut être entièrement automatisée, avec un mode haute cadence en option.",
+   "p": [
+    "SkinPack",
+    "Atmosphère modifiée (MAP)",
+    "Sous vide",
+    "Scellage simple"
+   ],
+   "k": "Types d'emballage",
+   "u": [
+    "Fromage",
+    "Viande",
+    "Boulangerie"
+   ]
+  },
+  {
+   "i": "qz-maxi",
+   "n": "Thermoformeuse sous vide et injection gaz",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Forme la barquette, fait le vide ou injecte le gaz, puis scelle : le grand format automatique de la gamme.",
+   "p": [
+    "Sous vide",
+    "Injection de gaz",
+    "Fonctionnement automatique"
+   ],
+   "k": "Procédés",
+   "u": [
+    "Charcuterie",
+    "Viande"
+   ]
+  },
+  {
+   "i": "qt",
+   "n": "Thermoformeuse full automatique QT",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Elle forme le pot, le remplit et le scelle en une seule ligne, avec une large plage de dosage.",
+   "p": [
+    "Formage du pot",
+    "Dosage et remplissage",
+    "Operculage"
+   ],
+   "k": "En une seule ligne",
+   "u": [
+    "Yaourt",
+    "Beurre",
+    "Fromage fondu"
+   ]
+  },
+  {
+   "i": "ffs",
+   "n": "Machine de formage, remplissage, scellage",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Part de la bobine et sort des pots formés, remplis et scellés, prêts à emballer.",
+   "p": [
+    "Formage",
+    "Remplissage",
+    "Scellage"
+   ],
+   "k": "En une seule ligne",
+   "u": [
+    "Yaourt",
+    "Desserts"
+   ]
+  },
+  {
+   "i": "mono-dose",
+   "n": "Thermoformeuse automatique mono-dose",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Pour les petites portions individuelles : confiture, miel, beurre.",
+   "p": [
+    "Portions individuelles",
+    "Fonctionnement automatique"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Confiture",
+    "Beurre"
+   ]
+  },
+  {
+   "i": "qp",
+   "n": "Operculeuse automatique",
+   "c": "cond",
+   "b": "Opack",
+   "t": "Compacte et robuste, avec une grande surface de scellage et un poste de chargement de longueur réglable.",
+   "p": [
+    "Pièces inox faciles à démonter",
+    "Commande par écran tactile",
+    "SkinPack, MAP, sous vide, scellage simple"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Barquettes",
+    "Mozzarella",
+    "Plats préparés"
+   ]
+  },
+  {
+   "i": "rotative",
+   "n": "Conditionneuse automatique rotative",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Plateau tournant qui remplit et scelle pots et barquettes préformés.",
+   "p": [
+    "Produits liquides ou pâteux",
+    "Avec ou sans morceaux",
+    "Opercules prédécoupés ou film en bobine"
+   ],
+   "k": "Ce qu'elle accepte",
+   "u": [
+    "Yaourt",
+    "Dessert",
+    "Sauces"
+   ]
+  },
+  {
+   "i": "lineaire",
+   "n": "Remplisseuse-scelleuse linéaire",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Version en ligne du remplissage et scellage, pour des emballages préformés.",
+   "p": [
+    "Produits liquides ou pâteux",
+    "Avec ou sans morceaux",
+    "Opercules prédécoupés ou film en bobine"
+   ],
+   "k": "Ce qu'elle accepte",
+   "u": [
+    "Yaourt",
+    "Crème dessert",
+    "Boissons"
+   ]
+  },
+  {
+   "i": "coupe-film",
+   "n": "Machine de coupage et scellage",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Coupe le film et scelle le pot, en configuration circulaire ou linéaire.",
+   "p": [
+    "Pots préformés",
+    "Film en bobine ou opercules prédécoupés"
+   ],
+   "k": "Ce qu'elle accepte",
+   "u": [
+    "Pots",
+    "Petites séries"
+   ]
+  },
+  {
+   "i": "vide-gaz",
+   "n": "Machine spéciale sur mesure",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Conçue selon votre produit et votre emballage, en configuration circulaire ou linéaire.",
+   "p": [
+    "Liquides et pâtes",
+    "Poudres et grains",
+    "Pots, bouteilles, tubes et bocaux"
+   ],
+   "k": "Adaptable à",
+   "u": [
+    "Projets spécifiques"
+   ]
+  },
+  {
+   "i": "stick",
+   "n": "Conditionneuse en sticks",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Exemple de machine spéciale pour les poudres et les grains.",
+   "p": [
+    "Poudres",
+    "Grains"
+   ],
+   "k": "Produits",
+   "u": [
+    "Café",
+    "Sucre",
+    "Épices"
+   ]
+  },
+  {
+   "i": "monobloc",
+   "n": "Monobloc full automatique",
+   "c": "bout",
+   "b": "Sezmak",
+   "t": "Mise en bouteille automatique, regroupée sur une seule machine.",
+   "p": [
+    "Produits en bouteille",
+    "Fonctionnement automatique"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Boissons",
+    "Sauces"
+   ]
+  },
+  {
+   "i": "bouchonneuse",
+   "n": "Remplisseuse linéaire rinçage et bouchage",
+   "c": "bout",
+   "b": "Sezmak",
+   "t": "Rince le flacon, le remplit puis le bouche, poste après poste.",
+   "p": [
+    "Rinçage",
+    "Remplissage",
+    "Bouchage"
+   ],
+   "k": "Postes",
+   "u": [
+    "Bouteilles",
+    "Flacons"
+   ]
+  },
+  {
+   "i": "boucheuse",
+   "n": "Boucheuse automatique",
+   "c": "bout",
+   "b": "Sezmak",
+   "t": "Pose et serre les bouchons sur le flacon, avec un bol qui les alimente en continu.",
+   "p": [
+    "Bol d'alimentation des bouchons",
+    "Convoyeur et table de réception",
+    "Cabine vitrée"
+   ],
+   "k": "Équipement",
+   "u": [
+    "Flacons",
+    "Bouteilles"
+   ]
+  },
+  {
+   "i": "etiqueteuse",
+   "n": "Étiqueteuse automatique",
+   "c": "bout",
+   "b": "Sezmak",
+   "t": "Déroule l'étiquette et l'applique sur le produit pendant qu'il avance sur le convoyeur.",
+   "p": [
+    "Réglage en hauteur par volants",
+    "Commande par écran",
+    "Montée sur roulettes"
+   ],
+   "k": "Équipement",
+   "u": [
+    "Flacons",
+    "Bouteilles"
+   ]
+  },
+  {
+   "i": "doypack",
+   "n": "Conditionneuse doypack",
+   "c": "cond",
+   "b": "Sezmak",
+   "t": "Remplit et ferme les sachets doypack.",
+   "p": [
+    "Sachets doypack"
+   ],
+   "k": "Emballage",
+   "u": [
+    "Produits secs",
+    "Grains"
+   ]
+  },
+  {
+   "i": "stockage",
+   "n": "Tank de stockage",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Plusieurs capacités, en simple paroi ou isolé, avec chauffage et refroidissement en option.",
+   "p": [
+    "Lait",
+    "Jus de fruits",
+    "Huile d'olive"
+   ],
+   "k": "Produits stockés",
+   "u": [
+    "Réception du lait"
+   ]
+  },
+  {
+   "i": "separateur",
+   "n": "Séparateur et clarificateur",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Sépare la crème et clarifie le lait, en fonctionnement continu.",
+   "p": [
+    "Séparation de la crème",
+    "Élimination des impuretés et des micro-organismes"
+   ],
+   "k": "Rôle",
+   "u": [
+    "Yaourt",
+    "Beurre",
+    "Crème"
+   ]
+  },
+  {
+   "i": "pasteurisateur",
+   "n": "Unité de pasteurisation",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Système automatique qui chauffe puis refroidit le lait par échangeurs à plaques.",
+   "p": [
+    "Échangeurs à plaques",
+    "Cycle automatique"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Lait",
+    "Yaourt",
+    "Fromage"
+   ]
+  },
+  {
+   "i": "cuve-past",
+   "n": "Cuve de pasteurisation",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Pasteurise en cuve : la solution des petits volumes et des fromageries.",
+   "p": [
+    "Pasteurisation en cuve",
+    "Avec agitateur"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Lait",
+    "Fromage"
+   ]
+  },
+  {
+   "i": "homogeneisateur",
+   "n": "Homogénéisateur",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Répartit finement la matière grasse pour une texture régulière et stable.",
+   "p": [
+    "Texture plus lisse",
+    "Moins de séparation de la crème"
+   ],
+   "k": "Bénéfices",
+   "u": [
+    "Lait",
+    "Yaourt",
+    "Crème"
+   ]
+  },
+  {
+   "i": "refroidissement",
+   "n": "Tank de refroidissement",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Conçu pour deux traites. Amène le lait de 35 °C à 4 °C en moins de 3 heures, par 32 °C ambiants.",
+   "p": [
+    "De 250 à 6 000 litres",
+    "35 °C à 4 °C en moins de 3 h"
+   ],
+   "k": "Données techniques",
+   "u": [
+    "Collecte du lait"
+   ]
+  },
+  {
+   "i": "tube",
+   "n": "Tube de dosage des ferments",
+   "c": "lait",
+   "b": "STK Makina",
+   "t": "Dose les ferments pendant la fabrication du yaourt.",
+   "p": [
+    "Monté sur chariot"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Yaourt"
+   ]
+  },
+  {
+   "i": "fromagere",
+   "n": "Cuve fromagère",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Amène le lait à la température de départ et sert à la préparation du caillé.",
+   "p": [
+    "Chauffe du lait",
+    "Préparation du caillé"
+   ],
+   "k": "Rôle",
+   "u": [
+    "Gouda",
+    "Mozzarella"
+   ]
+  },
+  {
+   "i": "tambour",
+   "n": "Tambour d'égouttage perforé",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Rotatif et perforé, il filtre le caillé et le sépare du lactosérum.",
+   "p": [
+    "Égouttage rotatif"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Gouda",
+    "Mozzarella"
+   ]
+  },
+  {
+   "i": "repartiteur",
+   "n": "Répartiteur de caillé",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Transfère le caillé vers l'étape suivante de la ligne.",
+   "p": [
+    "Trémie de réception",
+    "Transfert du caillé"
+   ],
+   "k": "Rôle",
+   "u": [
+    "Fromage fondu",
+    "Mozzarella"
+   ]
+  },
+  {
+   "i": "caillage",
+   "n": "Bac de caillage",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Bac inox pour le travail et le repos du caillé.",
+   "p": [
+    "Construction inox"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Fromages"
+   ]
+  },
+  {
+   "i": "vis",
+   "n": "Cuiseur à vapeur à vis",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Full automatique : cuisson à sec en circuit fermé, chauffée par circulation de vapeur.",
+   "p": [
+    "Cuisson à sec",
+    "Circuit fermé",
+    "Chauffe à la vapeur"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Mozzarella",
+    "Fromage fondu"
+   ]
+  },
+  {
+   "i": "filatrice",
+   "n": "Filatrice mozzarella",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Chauffe et étire le caillé pour obtenir la pâte filée de la mozzarella.",
+   "p": [
+    "Filage du caillé",
+    "Construction inox"
+   ],
+   "k": "Rôle",
+   "u": [
+    "Mozzarella"
+   ]
+  },
+  {
+   "i": "cuiseur",
+   "n": "Cuiseur semi-automatique 200 kg",
+   "c": "from",
+   "b": "Nouvel arrivage",
+   "t": "Pour le fromage fondu : injection de vapeur directe et indirecte, racleur et pompe à vide.",
+   "p": [
+    "Capacité 200 kg",
+    "Moteur 20 ch",
+    "Pompe à vide",
+    "Vapeur directe et indirecte",
+    "Racleur"
+   ],
+   "k": "Données techniques",
+   "u": [
+    "Fromage fondu"
+   ]
+  },
+  {
+   "i": "fondu-ligne",
+   "n": "Cuiseur fromage fondu",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "L'ensemble complet de cuisson du fromage fondu, de la cuve au cuiseur.",
+   "p": [
+    "Cuve",
+    "Cuiseur",
+    "Commande par écran"
+   ],
+   "k": "Composition",
+   "u": [
+    "Fromage fondu"
+   ]
+  },
+  {
+   "i": "mozza",
+   "n": "Formatrice de mozzarella",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Met la mozzarella en forme de boule ou de cerise.",
+   "p": [
+    "Boule",
+    "Cerise"
+   ],
+   "k": "Formes",
+   "u": [
+    "Mozzarella"
+   ]
+  },
+  {
+   "i": "saumure",
+   "n": "Bac de saumurage",
+   "c": "from",
+   "b": "STK Makina",
+   "t": "Étape de salage du fromage avant l'affinage en cave.",
+   "p": [
+    "Salage avant affinage"
+   ],
+   "k": "Rôle",
+   "u": [
+    "Gouda"
+   ]
+  },
+  {
+   "i": "sauces",
+   "n": "Process full automatique pour sauces",
+   "c": "sauc",
+   "b": "Sezmak",
+   "t": "Prépare et mélange les sauces dans un ensemble automatique.",
+   "p": [
+    "Cuve centrale et cuves d'appoint",
+    "Commande par écran"
+   ],
+   "k": "Composition",
+   "u": [
+    "Sauces",
+    "Condiments"
+   ]
+  },
+  {
+   "i": "compresseur",
+   "n": "Compresseur à vis VVK 20 D Plus-T",
+   "c": "air",
+   "b": "Vikoser",
+   "t": "L'air comprimé qui alimente vos machines de conditionnement.",
+   "p": [
+    "Compresseur à vis",
+    "Écran de contrôle"
+   ],
+   "k": "Caractéristiques",
+   "u": [
+    "Utilités"
+   ]
+  }
+ ],
+ "c": {
+  "cond": "Conditionnement",
+  "bout": "Mise en bouteille",
+  "lait": "Process lait et yaourt",
+  "from": "Process fromage",
+  "sauc": "Process sauces",
+  "air": "Air comprimé"
+ },
+ "l": [
+  {
+   "i": "yaourt",
+   "n": "Yaourt",
+   "f": "likid",
+   "t": "Du tank de réception au pot operculé.",
+   "s": [
+    "stockage",
+    "separateur",
+    "pasteurisateur",
+    "homogeneisateur",
+    "refroidissement",
+    "tube",
+    "qt"
+   ]
+  },
+  {
+   "i": "gouda",
+   "n": "Gouda",
+   "f": "kasar",
+   "t": "De la cuve au fromage sous emballage.",
+   "s": [
+    "pasteurisateur",
+    "fromagere",
+    "tambour",
+    "caillage",
+    "saumure",
+    "qz-midi"
+   ]
+  },
+  {
+   "i": "mozzarella",
+   "n": "Mozzarella",
+   "f": "peynir",
+   "t": "Du caillé à la boule conditionnée.",
+   "s": [
+    "pasteurisateur",
+    "fromagere",
+    "repartiteur",
+    "vis",
+    "mozza",
+    "qp"
+   ]
+  },
+  {
+   "i": "fondu",
+   "n": "Fromage fondu",
+   "f": "sut",
+   "t": "Une ligne courte : la cuisson est l'étape clé.",
+   "s": [
+    "repartiteur",
+    "cuiseur",
+    "qt"
+   ]
+  },
+  {
+   "i": "boissons",
+   "n": "Boissons",
+   "f": "n-bouteille",
+   "t": "De la cuve à la bouteille étiquetée.",
+   "s": [
+    "stockage",
+    "monobloc",
+    "etiqueteuse"
+   ]
+  },
+  {
+   "i": "sauces",
+   "n": "Sauces",
+   "f": "n-verre",
+   "t": "De la préparation au flacon étiqueté.",
+   "s": [
+    "sauces",
+    "bouchonneuse",
+    "etiqueteuse"
+   ]
+  }
+ ],
+ "s": [
+  {
+   "i": "lait",
+   "n": "Lait et yaourt",
+   "f": "likid",
+   "t": "Réception, pasteurisation, fermentation et mise en pot.",
+   "m": [
+    "stockage",
+    "separateur",
+    "pasteurisateur",
+    "homogeneisateur",
+    "refroidissement",
+    "tube",
+    "qt",
+    "rotative",
+    "lineaire",
+    "coupe-film",
+    "ffs",
+    "cuve-past"
+   ],
+   "l": [
+    "yaourt"
+   ]
+  },
+  {
+   "i": "fromage",
+   "n": "Fromage",
+   "f": "kasar",
+   "t": "Gouda, mozzarella, fromage fondu : du caillé à l'emballage.",
+   "m": [
+    "fromagere",
+    "tambour",
+    "repartiteur",
+    "caillage",
+    "vis",
+    "cuiseur",
+    "mozza",
+    "saumure",
+    "qz-mini",
+    "qz-midi",
+    "qp",
+    "filatrice",
+    "fondu-ligne",
+    "cuve-past"
+   ],
+   "l": [
+    "gouda",
+    "mozzarella",
+    "fondu"
+   ]
+  },
+  {
+   "i": "beurre",
+   "n": "Beurre et crème",
+   "f": "tereyagi",
+   "t": "Séparation de la crème et conditionnement en pot ou en barquette.",
+   "m": [
+    "separateur",
+    "pasteurisateur",
+    "qt",
+    "rotative",
+    "mono-dose"
+   ],
+   "l": []
+  },
+  {
+   "i": "viande",
+   "n": "Viande et charcuterie",
+   "f": "et",
+   "t": "Sous vide, sous atmosphère modifiée ou en SkinPack.",
+   "m": [
+    "qz-mini",
+    "qz-midi",
+    "qp",
+    "qz-maxi"
+   ],
+   "l": []
+  },
+  {
+   "i": "plats",
+   "n": "Plats préparés",
+   "f": "hazir",
+   "t": "Barquettes operculées et emballages thermoformés.",
+   "m": [
+    "qp",
+    "qz-mini",
+    "vide-gaz"
+   ],
+   "l": []
+  },
+  {
+   "i": "boulangerie",
+   "n": "Boulangerie",
+   "f": "unlu",
+   "t": "Emballage thermoformé pour pains et pâtisseries.",
+   "m": [
+    "qz-midi",
+    "qp"
+   ],
+   "l": []
+  },
+  {
+   "i": "mer",
+   "n": "Produits de la mer",
+   "f": "deniz",
+   "t": "Sous vide ou sous atmosphère modifiée pour garder la fraîcheur.",
+   "m": [
+    "qz-mini",
+    "qz-midi",
+    "qp"
+   ],
+   "l": []
+  },
+  {
+   "i": "secs",
+   "n": "Dattes et fruits secs",
+   "f": "kuru",
+   "t": "Barquettes, sachets et sticks pour produits secs.",
+   "m": [
+    "qp",
+    "qz-mini",
+    "stick",
+    "doypack"
+   ],
+   "l": []
+  },
+  {
+   "i": "boissons",
+   "n": "Boissons et bouteilles",
+   "f": "n-bouteille",
+   "t": "Rinçage, remplissage et bouchage de bouteilles et de flacons.",
+   "m": [
+    "monobloc",
+    "bouchonneuse",
+    "boucheuse",
+    "etiqueteuse",
+    "stockage"
+   ],
+   "l": [
+    "boissons"
+   ]
+  },
+  {
+   "i": "sauces",
+   "n": "Sauces et condiments",
+   "f": "n-verre",
+   "t": "De la préparation en cuve au pot, à la bouteille ou au sachet.",
+   "m": [
+    "sauces",
+    "bouchonneuse",
+    "rotative",
+    "monobloc",
+    "doypack",
+    "etiqueteuse"
+   ],
+   "l": [
+    "sauces"
+   ]
+  }
+ ],
+ "n": [
+  "qz-maxi",
+  "ffs",
+  "mono-dose",
+  "monobloc",
+  "bouchonneuse",
+  "boucheuse",
+  "etiqueteuse",
+  "doypack",
+  "cuve-past",
+  "filatrice",
+  "fondu-ligne",
+  "sauces",
+  "cuiseur",
+  "fromagere",
+  "vis",
+  "rotative",
+  "lineaire"
+ ]
+}

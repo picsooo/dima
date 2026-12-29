@@ -1,0 +1,44 @@
+burger();var B=document.body;
+var LS={g:function(){try{return JSON.parse(localStorage.getItem("dimasel")||"[]")}catch(e){return window.__s||[]}},s:function(a){window.__s=a;try{localStorage.setItem("dimasel",JSON.stringify(a))}catch(e){}}};
+var RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+/* slider */
+var ac=$(".ac");if(ac){var ps=$$(".pn",ac),bar=$(".hb b"),pb=$(".hb button"),cur=0,t0=0,acc=0,stop=RM,DUR=7000,
+set=function(i){cur=(i+ps.length)%ps.length;acc=0;ps.forEach(function(p,k){var o=k==cur;p.classList.toggle("on",o);if(o){p.removeAttribute("role");p.removeAttribute("tabindex")}else{p.setAttribute("role","button");p.tabIndex=0}})},
+lab=function(){pb.textContent=stop?"Lecture":"Pause"};
+ps.forEach(function(p,i){p.addEventListener("click",function(){if(i!=cur)set(i)});p.addEventListener("keydown",function(e){if(i!=cur&&(e.key=="Enter"||e.key==" ")){e.preventDefault();set(i)}})});
+pb.onclick=function(){stop=!stop;lab()};lab();set(0);
+var sx=null;ac.addEventListener("touchstart",function(e){sx=e.touches[0].clientX},{passive:true});ac.addEventListener("touchend",function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)set(cur+(d<0?1:-1))});
+requestAnimationFrame(function lp(t){var d=Math.min(60,t-(t0||t));t0=t;if(!stop&&!document.hidden){acc+=d;if(acc>DUR)set(cur+1)}bar.style.transform="scaleX("+Math.min(1,acc/DUR)+")";requestAnimationFrame(lp)})}
+/* catalogue */
+var fb=$(".fb");if(fb){var cat="",inp=$("input",fb),nz=function(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")},
+ap=function(){var q=nz(inp.value.trim()),n=0;$$(".cg").forEach(function(g){var v=0;$$(".mc",g).forEach(function(c){var o=(!cat||g.id==cat)&&(!q||nz(c.dataset.q).indexOf(q)>-1);c.hidden=!o;if(o)v++});$(".gr",g).classList.toggle("fq",!!q);g.hidden=!v;n+=v});$(".nr").hidden=n>0;$$("button",fb).forEach(function(b){b.setAttribute("aria-pressed",b.dataset.c==cat)})};
+$$("button",fb).forEach(function(b){b.onclick=function(){cat=b.dataset.c;ap();var y=fb.offsetTop;if(scrollY>y)scrollTo({top:$("#cat").offsetTop-150,behavior:"instant"})}});inp.addEventListener("input",ap);if(D.c[location.hash.slice(1)])cat=location.hash.slice(1);ap()}
+/* selection */
+var sb=$(".sb"),dw=document.createElement("aside");dw.className="dw";dw.setAttribute("aria-label","Ma sélection");B.appendChild(dw);
+var rd=function(){var a=LS.g().filter(D.g);$("b",sb).textContent=a.length;sb.classList.toggle("has",a.length>0);dw.innerHTML='<div><h3>Ma sélection</h3><button data-x>Fermer</button></div>'+(a.length?"<ul>"+a.map(function(i){return"<li>"+IM(i,"")+D.g(i).n+'<button data-r="'+i+'" aria-label="Retirer '+D.g(i).n+'">Retirer</button></li>'}).join("")+'</ul><a class="bt" href="contact.html?sel=1">Demander un devis</a>':'<p>Aucune machine pour le moment. Ajoutez celles qui vous intéressent pour les chiffrer en une seule demande.</p><a class="bt" href="machines.html">Voir les machines</a>');
+$$("[data-ad]").forEach(function(b){var o=a.indexOf(b.dataset.ad)>-1;b.classList.toggle("on",o);b.setAttribute("aria-pressed",o);b.textContent=o?"Ajoutée":(b.dataset.l||"Ajouter")})};
+document.addEventListener("click",function(e){var t=e.target,b=t.closest("[data-ad],[data-r]");if(b){var i=b.dataset.ad||b.dataset.r,a=LS.g(),k=a.indexOf(i);k>-1?a.splice(k,1):a.push(i);LS.s(a);rd();return}if(t.closest(".sb")){B.classList.add("dwo");$("[data-x]",dw).focus();return}if(t.closest("[data-x]")||(B.classList.contains("dwo")&&!t.closest(".dw")&&B.contains(t)))B.classList.remove("dwo");
+var c=t.closest("a[href]"),ch=c&&c.getAttribute("href");if(c&&D.m.some(function(x){return x.u6+".html"==ch})){$$("img").forEach(function(m){m.style.viewTransitionName=""});var im=$("img",c);if(im)im.style.viewTransitionName="mach"}
+if(t.closest("nav a")){B.classList.remove("nav");$(".bg").setAttribute("aria-expanded",false)}});
+document.addEventListener("keydown",function(e){if(e.key=="Escape")B.classList.remove("dwo","nav")});addEventListener("pageshow",rd);rd();forms();
+if(Q("sel")){var sl=LS.g().filter(D.g),ta=$("textarea");if(ta&&sl.length){var ns=sl.map(function(i){return D.g(i).n}).join(", ");ta.value="Machines sélectionnées : "+ns+".\n";var k=document.createElement("div");k.className="pk";k.innerHTML="<strong>Votre sélection</strong><p>"+ns+"</p>";var fo=$("form");fo.parentNode.insertBefore(k,fo)}}
+var wa=function(){var z=$(".pz"),r=z&&z.getBoundingClientRect();B.classList.toggle("sc-on",scrollY>innerHeight*.45&&!(r&&r.top<innerHeight*.5&&r.bottom>innerHeight*.6))};addEventListener("scroll",wa,{passive:true});wa();
+/* plongée */
+var pz=$(".pz");if(pz){var cam=$(".cam",pz),ci=$("img",cam),cps=$$(".cp",pz),dts=$$(".dots i",pz),P6=cps.map(function(c){return{x:+c.dataset.x,y:+c.dataset.y,z:+c.dataset.z}}),R6=2400/1561,cv=null,tg=null,run=0,
+state=function(t){var n=P6.length-1,f=Math.max(0,Math.min(n,t*n)),i=Math.min(n-1,Math.floor(f)),k=f-i;k=Math.max(0,Math.min(1,(k-.28)/.44));k=k*k*(3-2*k);var a=P6[i],b=P6[i+1];return{x:a.x+(b.x-a.x)*k,y:a.y+(b.y-a.y)*k,z:a.z*Math.pow(b.z/a.z,k),i:Math.round(f)}},
+draw=function(){var W=innerWidth,H=pz.firstElementChild.clientHeight,m=W<1021,b=m?W*.94:Math.min(W*.8,H*.86*R6),h=b/R6,w=b*cv.z*(m?1.25:1)/1,hh=w/R6,q=Math.min(1,(cv.z-1)/1.2),fx=m?.5:.5+.14*q+(1-q)*.04,fy=m?.4:.47;if(cv.z<1.02&&m)w=b,hh=h;cam.style.width=w+"px";cam.style.transform="translate3d("+(W*fx-cv.x*w)+"px,"+(H*fy-cv.y*hh)+"px,0)"},
+step=function(){var d=0;["x","y","z"].forEach(function(k){var e=tg[k]-cv[k];d+=Math.abs(e);cv[k]+=RM?e:e*.14});draw();if(d>.0008)requestAnimationFrame(step);else run=0},
+sc6=function(){var r=pz.getBoundingClientRect(),t=-r.top/(r.height-innerHeight);if(r.top>innerHeight||r.bottom<0){if(cv)return}tg=state(t);if(!cv)cv={x:tg.x,y:tg.y,z:tg.z};cps.forEach(function(c,k){c.classList.toggle("on",k==tg.i)});dts.forEach(function(c,k){c.classList.toggle("on",k<=tg.i)});if(!run){run=1;requestAnimationFrame(step)}};
+addEventListener("scroll",sc6,{passive:true});addEventListener("resize",function(){sc6();draw()});sc6()}
+/* vues et loupe */
+var zm=$(".zm");if(zm){var zi=$("img",zm),lb=document.createElement("div"),sc=1;lb.className="lb";lb.setAttribute("role","dialog");lb.setAttribute("aria-label","Photo agrandie");lb.innerHTML='<button>Fermer</button><img alt="" draggable="false"><p>Touchez pour zoomer, déplacez pour explorer</p>';B.appendChild(lb);var li=$("img",lb),
+org=function(e){li.style.transformOrigin=(e.clientX-li.offsetLeft)/li.offsetWidth*100+"% "+(e.clientY-li.offsetTop)/li.offsetHeight*100+"%"},
+opn=function(){li.src=zm.dataset.hd;li.alt=zi.alt;lb.classList.add("op");B.style.overflow="hidden";$("button",lb).focus()},cl=function(){if(!lb.classList.contains("op"))return;lb.classList.remove("op","z");li.style.transform="";B.style.overflow="";$(".lp").focus()};
+zm.onclick=opn;$(".lp").onclick=opn;$("button",lb).onclick=function(e){e.stopPropagation();cl()};document.addEventListener("keydown",function(e){if(e.key=="Escape")cl()});
+var mvd=0,px=0,py=0;lb.addEventListener("pointerdown",function(e){mvd=0;px=e.clientX;py=e.clientY});lb.addEventListener("pointermove",function(e){if(!lb.classList.contains("z"))return;if(Math.abs(e.clientX-px)+Math.abs(e.clientY-py)>8)mvd=1;if(e.pointerType=="mouse")org(e);else if(e.pressure>0||e.buttons){var o=li.style.transformOrigin.split(" ").map(parseFloat);li.style.transformOrigin=Math.max(0,Math.min(100,o[0]-e.movementX/li.offsetWidth*55))+"% "+Math.max(0,Math.min(100,o[1]-e.movementY/li.offsetHeight*55))+"%"}});
+lb.addEventListener("click",function(e){if(mvd&&!matchMedia("(hover:hover)").matches){mvd=0;return}if(lb.classList.contains("z")){lb.classList.remove("z");li.style.transform=""}else{org(e);li.style.transform="scale(3)";setTimeout(function(){if(li.style.transform)lb.classList.add("z")},360)}});
+$$(".vu [data-v]").forEach(function(b){b.onclick=function(){$$(".vu [data-v]").forEach(function(o){o.setAttribute("aria-pressed",o==b)});zm.classList.add("sw");setTimeout(function(){zi.src="a/m/"+b.dataset.v+".webp";zm.dataset.hd="a/hd/"+b.dataset.v+".webp";zi.onload=function(){zm.classList.remove("sw")}},220)}})}
+var pfs=$$(".spo");if(pfs.length&&!RM){var pfw=function(){pfs.forEach(function(p){var r=p.getBoundingClientRect(),t=Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8)));p.style.setProperty("--p",1-Math.pow(1-t,2))})};addEventListener("scroll",pfw,{passive:true});addEventListener("resize",pfw);pfw()}
+/* pages produit */
+var t6=$$(".tb6 a");if(t6.length){var ts=t6.map(function(a){return $(a.getAttribute("href"))}),tf=function(){var k=-1;ts.forEach(function(s,i){if(s.getBoundingClientRect().top<innerHeight*.4)k=i});t6.forEach(function(a,i){a.classList.toggle("on",i==k)})};addEventListener("scroll",tf,{passive:true});tf()}
+var tx=$("textarea");if(tx&&Q("n")=="fiche")tx.value="Merci de m'envoyer la fiche technique de cette machine.\n";
