@@ -12,7 +12,7 @@ RewriteBase /
 # certificat SSL automatique du cPanel : ne pas rediriger
 RewriteRule ^\.well-known/ - [L]
 
-# https, sans www
+# https, sans www (mise en ligne du 29/12/2026)
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !=https
 RewriteCond %{HTTP_HOST} ^(www\.)?dimamachinery\.com$ [NC]
