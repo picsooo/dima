@@ -11,3 +11,7 @@
 ## Secrets GitHub (Settings, Secrets and variables, Actions)
 `FTP_HOST`, `FTP_USER`, `FTP_PASSWORD`. `FTP_DIR` est facultatif : sans lui, le site va dans `public_html/` s'il existe, sinon dans le dossier du compte FTP.
 Si WordPress est encore dans le dossier, l'envoi est refusé.
+
+## Page d'attente
+Tant que `public/bientot.on` existe, les visiteurs voient la page « Notre nouveau site arrive » et le site s'ouvre avec le mot de passe (`public/acces.php`).
+Pour ouvrir le site à tous : supprimer `public/bientot.on` et pousser.

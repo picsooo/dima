@@ -37,13 +37,19 @@ RewriteRule ^process-ligne-de-production/?$ /index.html#ligne [R=301,L,NE]
 RewriteRule "^(website|site)[ _-]?old(/|$)" - [F,L,NC]
 RewriteRule "^old[ _-]?(website|site)(/|$)" - [F,L,NC]
 
+# page d'attente : tant que bientot.on existe, les pages passent par acces.php
+RewriteCond %{DOCUMENT_ROOT}/bientot.on -f
+RewriteRule ^$ acces.php?f=index.html [L]
+RewriteCond %{DOCUMENT_ROOT}/bientot.on -f
+RewriteRule ^([a-z0-9-]+\.html)$ acces.php?f=$1 [L]
+
 # WordPress n'existe plus ici : adresses supprimées
 RewriteRule ^(wp-admin|wp-content|wp-includes|wp-json)(/|$) - [G,L]
 RewriteRule ^(wp-[a-z-]+|xmlrpc)\.php$ - [G,L]
 </IfModule>
 
 # fichiers internes
-<FilesMatch "^\.ftp-deploy">
+<FilesMatch "^(\.ftp-deploy|\.ht|bientot\.on)">
 Require all denied
 </FilesMatch>
 
